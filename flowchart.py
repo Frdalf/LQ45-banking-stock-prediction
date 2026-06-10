@@ -12,7 +12,7 @@ import matplotlib.patches as mpatches
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 import os
 
-os.makedirs('outputs/figures', exist_ok=True)
+os.makedirs('Code/outputs/figures', exist_ok=True)
 
 # ── Warna ──────────────────────────────────────────────────────────────────────
 C_DATA   = '#D6E4F0'   # biru muda  — tahap data
@@ -187,7 +187,7 @@ ax.text(CX, 0.35, 'Fig. 1.  Research methodology flowchart',
         ha='center', va='center', fontsize=8.5, style='italic', color='#333')
 
 plt.tight_layout(pad=0.3)
-plt.savefig('outputs/figures/fig1_methodology_flowchart.png',
+plt.savefig('Code/outputs/figures/fig1_methodology_flowchart.png',
             dpi=300, bbox_inches='tight', facecolor='white')
 plt.close()
 print("Flowchart berhasil disimpan: outputs/figures/fig1_methodology_flowchart.png")
